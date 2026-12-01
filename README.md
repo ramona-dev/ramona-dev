@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**ramona-dev/ramona-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+- 📚 Sempre buscando aprender novas tecnologias.
+- 🎯 Em busca de uma oportunidade de estágio ou primeira experiência profissional.
+- ✨ Gosto de transformar ideias em projetos.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias e ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
+</div>
+
+*Tecnologias em aprendizado e que pretendo explorar.*
+
+## 📂 Meus projetos
+
+Aqui você encontrará projetos desenvolvidos durante meus estudos,
+experimentos e desafios de programação.
+
+- 🌐 Projetos Web
+- 🧠 Exercícios de lógica de programação
+- 📚 Projetos de aprendizado
+- 🚀 Projetos pessoais
+
+## 📫 Vamos nos conectar?
+
+- 💼 LinkedIn: [Meu LinkedIn](SEU_LINK)
+- 📧 E-mail: ramona.vitoria@aluno.ufca.edu.br
+
+---
